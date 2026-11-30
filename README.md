@@ -13,7 +13,7 @@ Cleaning and analyzing IMDB movie data in PostgreSQL with regex, views, joins, a
 
 ## Overview
 
-A SQL project on a sample of the IMDB database, built as Project 1 for UC Berkeley's Data 101 (Data Engineering), Fall 2022. The notebook connects to PostgreSQL through `ipython-sql`. It explores table metadata, cleans messy free-text fields (MPAA ratings, gross earnings, and budgets stored as strings in many currencies) into numeric views, and then analyzes them with joins, aggregations, and window functions.
+A SQL project on a sample of the IMDB database, built as Project 1 for UC Berkeley's Data 101 (Data Engineering). The notebook connects to PostgreSQL through `ipython-sql`. It explores table metadata, cleans messy free-text fields (MPAA ratings, gross earnings, and budgets stored as strings in many currencies) into numeric views, and then analyzes them with joins, aggregations, and window functions.
 
 ## Highlights
 
@@ -89,4 +89,4 @@ PostgreSQL, SQL, Jupyter, `ipython-sql`, pandas
 
 ## Acknowledgments
 
-Built for **UC Berkeley Data 101: Data Engineering** (Fall 2022) as an individual project. The project skeleton, questions, IMDB database sample, and autograder tests were provided by the course staff. I wrote the SQL queries and the written answers.
+Built for **UC Berkeley Data 101: Data Engineering** as an individual project. The project skeleton, questions, IMDB database sample, and autograder tests were provided by the course staff. I wrote the SQL queries and the written answers.
